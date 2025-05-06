@@ -6,7 +6,11 @@ This Project was created with a vision to replicate some of the BIG Paid models 
 
 - Save Cost for myself and of course friends/family and co-workers.
  
-- Learn Newer JS Frameworks, really hot CSS frameworks like Tailwind 
+- Learn Newer JS Frameworks, really hot CSS frameworks like Tailwind.
+
+- Add some really cool and new features on top of just Resume, Cover Letter generation that works behind the scenes. Specifically, a CRON job to update Market Outlook and Trends, Skills in demand for their respective Stream and for user Dashboards using AI.(This Job is scheduled to run on a specific time and can be extended to execute a variety of heavy lifting actions in future).
+
+- Help users to clear Mock-UP interviews that are generated Completely by the AI and saved in the db to revise and prepare at a later date. (Currently 10 Questions but can be changed very easily).
 
 - How can I leverage Third Party Authentication tools like Clerk(to save some time and come up with a working framework within a week), although a custom AUTH could be implemented at a later date.
 
